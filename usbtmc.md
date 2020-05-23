@@ -4,10 +4,11 @@ udev permissions for usbtmc devices
 To make sure the usbtmc devices have lax permissions, I do the following.
 
 First, I create a group called “usbtmc” and add myself to the group
-
+`
 groupadd usbtmc
-gpasswd -a awebster usbtmc
 
+gpasswd -a awebster usbtmc
+`
 Log out and log in again to get the permissions set correctly.
 
 Next, you’ll have to edit some udev rules in /lib/udev/rules.d/51-usbtmc.rules. On Debian systems this should be put in /etc/udev/rules.d/51-usbtmc.rules.
@@ -24,6 +25,7 @@ On Debian you have to reload the rules:
 
 `
 udevadm control --reload-rules
+
 udevadm trigger
 `
 
