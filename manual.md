@@ -19,8 +19,14 @@
 * spustit skript
 `cd ~/git/micsig`  
 `micsig.py | tee jmenobourky.csv`
-
- # Zpatky na ODZ
+* spustit kameru
+# Po bource
+* pockat na miste alespon 45 minut
+# Pred odjezdem
+* Zastavit script
+* Vypnout meteostanici
+* Vypnout RT
+# Zpatky na ODZ
 * Meteostanici pred rozsroubovanim a vyjmutim SDcard osusit
 * Nahrat pres wifi data na kapybaru z
   * http://147.231.24.74/
@@ -32,6 +38,10 @@
 * Smazat data z RT
   * ssh root@147.231.24.74 (password: 2016-1)
   * rm /opt/data/data.dbf
+* Vypnout RT
+* Vypnout Osciloskop
+* Vypnout Kameru
+* Vypnout Notebook
 * Prepojit napajeni pristroju z menice na 230 V
 
 
