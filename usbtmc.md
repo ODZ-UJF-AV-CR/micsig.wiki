@@ -3,7 +3,6 @@
 
 `sudo su`  
 `echo 'KERNEL=="usbtmc[0-9]", MODE="0660", GROUP="plugdev"' > /etc/udev/rules.d/00-usb-permissions.rules'  
-   
 `echo 'KERNEL=="ttyACM[0-9]", MODE="0660", GROUP="plugdev"' >> /etc/udev/rules.d/00-usb-permissions.rules'    
 
 `udevadm control --reload-rules`  
