@@ -12,11 +12,24 @@
 * Zapnout RT
 * Zapnout Meteostanici
 * Zapnout osciloskop
+  * 100 ms/div, 20 - 100 mV/div (podle vzdalenosti od bourky a ruseni)
+  * Pretrigger 200 ms
   * Trigger PulseWidth, Negative, > 45 us
   * Ulozit jeden prubeh Save, Local, BIN, Save
-* Spustit notebook (user:car, password: medved)
+* Spustit notebook (user:car, password: jakou u ostatnich NTB)
 * spustit skript
 `cd ~/git/micsig`  
 `micsig.py | tee jmenobourky.csv`
 
- 
+ # Zpatky na ODZ
+* Nahrat pres wifi data na kapybaru z
+  * http://147.231.24.74/
+  * ~/git/micsig/jmenobourky.csv
+  * z SDcard kamery
+  * z oscyloskopu (musi se prepnout do modu mprenaseni souboru)
+* Meteostanici pred rozsroubovanim a vyjmutim SDcard osusit
+* Smazat data z RT
+  * ssh root@147.231.24.74 (password: 2016-1)
+  * rm /opt/data/data.dbf
+
+
