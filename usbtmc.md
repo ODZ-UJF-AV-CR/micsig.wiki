@@ -5,8 +5,8 @@ To make sure the usbtmc devices have lax permissions, I do the following.
 
 First, I create a group called “usbtmc” and add myself to the group
 
-``groupadd usbtmc
-``gpasswd -a awebster usbtmc
+`groupadd usbtmc`
+`gpasswd -a awebster usbtmc`
 
 Log out and log in again to get the permissions set correctly.
 
