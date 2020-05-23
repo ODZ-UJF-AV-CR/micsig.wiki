@@ -1,0 +1,1 @@
+usbtmc device rights
