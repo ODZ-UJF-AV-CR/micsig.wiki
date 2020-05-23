@@ -15,9 +15,9 @@ Next, you’ll have to edit some udev rules in /lib/udev/rules.d/51-usbtmc.rules
 and add the following line to one of these files
 
 `# this is the general rule that covers usbtmc devices`  
-`KERNEL=="usbtmc/*", MODE="0666", GROUP="usbtmc"`  
-`KERNEL=="usbtmc[0-9]", MODE="0666", GROUP="usbtmc"`  
-`KERNEL=="ttyACM[0-9]", MODE="0666", GROUP="usbtmc"`  
+`# KERNEL=="usbtmc/*", MODE="0666", GROUP="usbtmc"`  
+`KERNEL=="usbtmc[0-9]", MODE="0666", GROUP="plugdev"`  
+`KERNEL=="ttyACM[0-9]", MODE="0666", GROUP="plugdev"`  
 
 This will make it such that every time there’s a /dev/usbtmc[0-9] device, it will belong to the group usbtmc and have 0666 permissions.
 
