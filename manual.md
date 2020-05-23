@@ -32,5 +32,6 @@
 * Smazat data z RT
   * ssh root@147.231.24.74 (password: 2016-1)
   * rm /opt/data/data.dbf
+* Prepojit pristroje z menice na 230 V
 
 
