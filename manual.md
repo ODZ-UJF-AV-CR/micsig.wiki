@@ -16,7 +16,7 @@
   * Trigger PulseWidth, Negative, > 45 us
   * Ulozit jeden prubeh Save, Local, BIN, Save
 * Spustit notebook (user:car, password: jakou u ostatnich NTB)
-* spustit skript
+* spustit skript  
 `cd ~/git/micsig`  
 `micsig.py | tee jmenobourky.csv`
 * spustit kameru
