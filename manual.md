@@ -1,6 +1,6 @@
 # V garazi
-* Zkontrolovat cas kamery
-* Zkontrolovat cas osciloskopu
+* Zkontrolovat cas kamery UTC
+* Zkontrolovat cas osciloskopu UTC
 * Prepojit napajeni pristroju na menic
 # Jedeme k bource
 * Tablet rozdelime na dve obrazovky
@@ -20,6 +20,13 @@
 `cd ~/git/micsig`  
 `micsig.py | tee jmenobourky.csv`
 * spustit kameru
+  * Zaostrit na nekonecno
+  * nastavit clonu na tmavy obrazek
+  * Record Length 1 s
+  * 1280x360 3030 fps
+  * Pre-trigger 0.1999 s, Post-trigger 0.7998 s
+  * Trigger BNC, Exposure Trigger
+
 # Po bource
 * pockat na miste alespon 45 minut
 # Pred odjezdem
