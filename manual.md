@@ -25,7 +25,7 @@
   * Record Length 1 s
   * 1280x360 3030 fps
   * Pre-trigger 0.1999 s, Post-trigger 0.7998 s
-  * Trigger BNC, Record End Trigger, 1 mA Pullup
+  * Trigger BNC, Record End Trigger
 
 # Po bource
 * pockat na miste alespon 45 minut
