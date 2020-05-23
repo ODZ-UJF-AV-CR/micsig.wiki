@@ -1,12 +1,10 @@
 
 # udev permissions for usbtmc devices
 
-`sudo su`  
-`echo 'KERNEL=="usbtmc[0-9]", MODE="0660", GROUP="plugdev"' > /etc/udev/rules.d/00-usb-permissions.rules'<br/>
-
-`echo 'KERNEL=="ttyACM[0-9]", MODE="0660", GROUP="plugdev"' >> /etc/udev/rules.d/00-usb-permissions.rules'<br/> 
-
-`udevadm control --reload-rules`  
+`sudo su`<br/>
+`echo 'KERNEL=="usbtmc[0-9]", MODE="0660", GROUP="plugdev"' > /etc/udev/rules.d/00-usb-permissions.rules`<br/>
+`echo 'KERNEL=="ttyACM[0-9]", MODE="0660", GROUP="plugdev"' >> /etc/udev/rules.d/00-usb-permissions.rules`<br/> 
+`udevadm control --reload-rules`<br/>
 
 To make sure the usbtmc devices have lax permissions, I do the following.
 
