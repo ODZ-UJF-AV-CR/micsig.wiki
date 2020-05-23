@@ -1,5 +1,4 @@
 # V garazi
-* Prepojit na menic
 * Zkontrolovat cas kamery
 * Zkontrolovat cas osciloskopu
 * Prepojit na menic
