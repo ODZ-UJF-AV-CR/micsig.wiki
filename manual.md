@@ -40,7 +40,9 @@
   * ~/git/micsig/jmenobourky.csv
   * z SDcard kamery
   * z SDcard meteostanice
-  * z oscyloskopu (musi se prepnout do modu prenaseni souboru)
+  * z oscyloskopu
+    * musi se prepnout do modu prenaseni souboru Domecek, Settings, USB, USB Storrage Device
+    * Pro smazani dat Domecek, Files, BIN, Select, Delete a to same s Picture
 * Vzdy po prenosu lokalni data smazat
 * Smazat data z RT
   * ssh root@147.231.24.74 (password: 2016-1)
