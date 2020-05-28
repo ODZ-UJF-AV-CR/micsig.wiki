@@ -36,7 +36,8 @@
 # Zpatky na ODZ
 * Meteostanici pred rozsroubovanim a vyjmutim SDcard osusit
 * Nahrat pres wifi data na kapybaru z
-  * http://147.231.24.74/
+  * http://147.231.24.74/ (RT#2)
+  * http://147.231.24.75/ (RT#3)
   * ~/git/micsig/jmenobourky.csv
   * z SDcard kamery
   * z SDcard meteostanice
