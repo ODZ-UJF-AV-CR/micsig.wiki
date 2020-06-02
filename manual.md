@@ -8,6 +8,7 @@
   * vpravo windy Radar [windy](https://www.windy.com/-Weather-radar-radar?radar,49.486,15.743,7)
   * na palubnim pocitaci navigace pres Android Auto
 # Po zaparkovani
+* Vypnout měnič
 * Zapnout RT
 * Zapnout Meteostanici
 * Zapnout osciloskop
@@ -18,14 +19,14 @@
 * Spustit notebook (user:car, password: jakou u ostatnich NTB)
 * spustit skript  
 `cd ~/git/micsig`  
-`micsig.py | tee jmenobourky.csv`
+`./micsig.py | tee jmenobourky.csv`
 * spustit kameru
   * Zaostrit na nekonecno
   * nastavit clonu na tmavy obrazek
-  * Record Length 1 s
+  * Record Settings/Record Length 1 s
   * 1280x360 3030 fps
-  * Pre-trigger 0.1999 s, Post-trigger 0.7998 s
-  * Trigger BNC, Record End Trigger
+  * Record Settings/Trigger Delay/Pre-trigger 0.1999 s, Post-trigger 0.7998 s
+  * Trigger/IO Settings/Trigger BNC, Record End Trigger
 
 # Po bource
 * pockat na miste alespon 45 minut
