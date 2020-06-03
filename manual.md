@@ -22,7 +22,7 @@
 `./micsig.py | tee jmenobourky.csv`
 * spustit kameru (musí se vytemperovat na stabilní teplotu)
   * Zaostrit na nekonecno
-  * nastavit clonu na tmavy obrazek
+  * nastavit clonu na tmavy obrazek - podle náhledu v kameře
   * Record Settings/Record Length 1 s
   * 1280x360 3030 fps
   * Record Settings/Trigger Delay/Pre-trigger 0.1999 s, Post-trigger 0.7998 s
