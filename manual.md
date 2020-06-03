@@ -27,6 +27,7 @@
   * 1280x360 3030 fps
   * Record Settings/Trigger Delay/Pre-trigger 0.1999 s, Post-trigger 0.7998 s
   * Trigger/IO Settings/Trigger BNC, Record End Trigger
+  * Trigger Treshold 2.5 V 
 
 # Po bource
 * pockat na miste alespon 45 minut
