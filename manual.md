@@ -20,7 +20,7 @@
 * spustit skript  
 `cd ~/git/micsig`  
 `./micsig.py | tee jmenobourky.csv`
-* spustit kameru
+* spustit kameru (musí se vytemperovat na stabilní teplotu)
   * Zaostrit na nekonecno
   * nastavit clonu na tmavy obrazek
   * Record Settings/Record Length 1 s
