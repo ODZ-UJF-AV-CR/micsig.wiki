@@ -20,7 +20,7 @@
 * spustit skript  
 `cd ~/git/micsig`  
 `./micsig.py | tee jmenobourky.csv`
-* spustit kameru (musí se vytemperovat na stabilní teplotu)
+* spustit [kameru](https://www.krontech.ca/store/Chronos-1-4-high-speed-camera-p92268927) (musí se vytemperovat na stabilní teplotu)
   * Zaostrit na nekonecno
   * nastavit clonu na tmavy obrazek - podle náhledu v kameře (Shutter je potřeba mít nastavený zhruba uprostřed rozsahu)
   * Record Settings/Record Length 1 s
